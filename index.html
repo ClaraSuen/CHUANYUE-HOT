@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no"
+    />
+    <meta name="theme-color" content="#0576ff" />
+    <meta name="format-detection" content="telephone=no, email=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>川粤 HOT｜青春实践探科创</title>
+    <meta
+      name="description"
+      content="川粤火线启新程，青春实践探科创。三下乡主题移动端 H5。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="h5" id="h5" aria-label="川粤 HOT 三下乡主题 H5">
+      <section class="screen hero" id="home" data-screen="首页">
+        <img
+          class="hero__art"
+          src="./assets/chuanyue-hot.gif"
+          alt="川粤 HOT，川粤火线启新程，青春实践探科创"
+        />
+        <div class="hero__shade" aria-hidden="true"></div>
+
+        <div class="pixel-stars" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+
+        <header class="topbar topbar--light">
+          <span class="topbar__tag">2026 · 青春三下乡</span>
+        </header>
+
+        <div class="hero__content">
+          <button class="hero-cta" type="button" data-jump="journey" aria-label="即刻出发">
+            <img src="./assets/cta-start-transparent.png" alt="" />
+          </button>
+        </div>
+      </section>
+
+      <section class="screen journey" id="journey" data-screen="实践">
+        <div class="paper-noise" aria-hidden="true"></div>
+        <header class="topbar">
+          <span class="topbar__tag topbar__tag--blue">01 / 双城实践</span>
+          <button class="mini-home" type="button" data-jump="home" aria-label="返回首页">HOT</button>
+        </header>
+
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--blue">CHENGDU → SHENZHEN</p>
+          <h2><em>从成都筹备</em><br />到深圳参访</h2>
+          <p>团队在成都完成任务分工与行动规划，随后前往深圳开展线下参观，在双城联动中积累经验、拓展视野。</p>
+        </div>
+
+        <div class="route-stage reveal" data-active-route="chengdu" aria-label="成都至深圳双城实践阶段">
+          <div class="route-line" aria-hidden="true"></div>
+          <div class="route-vehicle" aria-hidden="true">
+            <img src="./assets/route-bus-transparent.png" alt="" />
+          </div>
+          <button class="route-stop is-active" type="button" data-route="chengdu">
+            <span class="route-stop__index">01</span>
+            <strong>成都</strong>
+            <small>统筹规划</small>
+          </button>
+          <button class="route-stop" type="button" data-route="shenzhen">
+            <span class="route-stop__index">02</span>
+            <strong>深圳</strong>
+            <small>线下参访</small>
+          </button>
+        </div>
+
+        <article class="route-detail reveal" id="routeDetail" aria-live="polite">
+          <div>
+            <span id="routeNumber">筹备阶段</span>
+            <h3 id="routeTitle">明确分工，规划行动</h3>
+          </div>
+          <p id="routeCopy">团队在成都围绕实践目标完成成员分工与行动规划，梳理任务安排，为深圳线下参访做好充分准备。</p>
+          <button class="text-link" type="button" data-jump="missions">查看行动记录 <span>→</span></button>
+        </article>
+      </section>
+
+      <section class="screen missions" id="missions" data-screen="行动">
+        <div class="missions__backdrop" aria-hidden="true"></div>
+        <header class="topbar topbar--light">
+          <span class="topbar__tag">02 / 深圳行动</span>
+          <button class="mini-home mini-home--light" type="button" data-jump="home" aria-label="返回首页">HOT</button>
+        </header>
+
+        <div class="section-head section-head--light reveal">
+          <p class="eyebrow">SHENZHEN IN ACTION</p>
+          <h2><em>两种身份</em><br />走进企业实践现场</h2>
+        </div>
+
+        <div class="mission-tabs reveal" role="tablist" aria-label="行动身份切换">
+          <button class="mission-tab is-active" id="tab-observer" type="button" role="tab" aria-selected="true" aria-controls="panel-observer" data-mission="observer">
+            <span>察</span>车间观察员
+          </button>
+          <button class="mission-tab" id="tab-visitor" type="button" role="tab" aria-selected="false" aria-controls="panel-visitor" data-mission="visitor">
+            <span>访</span>企业参访者
+          </button>
+        </div>
+
+        <div class="mission-panels reveal">
+          <article class="mission-panel is-active" id="panel-observer" role="tabpanel" aria-labelledby="tab-observer">
+            <div class="mission-panel__number">01</div>
+            <p class="mission-panel__kicker">OBSERVE · RECORD · LEARN</p>
+            <h3>走进车间<br />观察作业现场</h3>
+            <p>透过观察窗了解作业环境与现场流程，走进仓储和工作区域，记录产品展示与实际应用。</p>
+            <ul><li>车间观察</li><li>仓储走访</li><li>产品展示</li></ul>
+          </article>
+          <article class="mission-panel" id="panel-visitor" role="tabpanel" aria-labelledby="tab-visitor" hidden>
+            <div class="mission-panel__number">02</div>
+            <p class="mission-panel__kicker">VISIT · TALK · EXPERIENCE</p>
+            <h3>走进企业<br />对话一线团队</h3>
+            <p>实地参观企业空间，围绕产品与行业展开交流座谈，并通过现场体验加深对产品应用的理解。</p>
+            <ul><li>企业参观</li><li>交流座谈</li><li>产品体验</li></ul>
+          </article>
+        </div>
+
+        <button class="floating-next" type="button" data-jump="results">
+          查看实践成果 <span>↓</span>
+        </button>
+
+        <div class="mission-panda" aria-hidden="true">
+          <img src="./assets/panda-rest-cycle.gif" alt="" />
+        </div>
+      </section>
+
+      <section class="screen results" id="results" data-screen="成果">
+        <div class="paper-noise" aria-hidden="true"></div>
+        <header class="topbar">
+          <span class="topbar__tag topbar__tag--blue">03 / 成果记录</span>
+          <button class="mini-home" type="button" data-jump="home" aria-label="返回首页">HOT</button>
+        </header>
+
+        <div class="section-head reveal">
+          <p class="eyebrow eyebrow--orange">FIELD NOTES</p>
+          <h2><em>成果一览</em><br />企业实践现场</h2>
+          <p>点击分类切换现场记录，卡片内可上下浏览完整图文成果。</p>
+        </div>
+
+        <div class="result-carousel reveal" aria-label="企业实践成果卡片">
+          <div class="result-switch" role="tablist" aria-label="成果内容切换">
+            <button class="is-active" id="result-tab-workshop" type="button" role="tab" aria-selected="true" aria-controls="result-workshop" data-result-index="0">
+              <span>01</span> 车间观察
+            </button>
+            <button id="result-tab-enterprise" type="button" role="tab" aria-selected="false" aria-controls="result-enterprise" data-result-index="1">
+              <span>02</span> 企业参访
+            </button>
+          </div>
+
+          <div class="result-stage" id="resultStage" aria-live="polite">
+            <article class="result-slide is-active" id="result-workshop" role="tabpanel" aria-labelledby="result-tab-workshop">
+              <div class="result-slide__head">
+                <span class="result-slide__number">01</span>
+                <div>
+                  <small>FIELD RECORD</small>
+                  <h3>车间观察记录</h3>
+                </div>
+              </div>
+              <div class="result-slide__media" tabindex="0">
+                <img src="./assets/action-workshop.png" alt="车间观察、仓储作业区与产品展示区现场记录" />
+              </div>
+              <div class="result-slide__copy">
+                <span class="result-slide__scroll">上下查看完整记录 ↓</span>
+                <p>车间观察 · 仓储作业 · 产品展示</p>
+              </div>
+            </article>
+            <article class="result-slide result-slide--orange" id="result-enterprise" role="tabpanel" aria-labelledby="result-tab-enterprise" hidden>
+              <div class="result-slide__head">
+                <span class="result-slide__number">02</span>
+                <div>
+                  <small>FIELD RECORD</small>
+                  <h3>企业参访记录</h3>
+                </div>
+              </div>
+              <div class="result-slide__media" tabindex="0">
+                <img src="./assets/action-enterprise.png" alt="企业参观、交流座谈与产品体验现场记录" />
+              </div>
+              <div class="result-slide__copy">
+                <span class="result-slide__scroll">上下查看完整记录 ↓</span>
+                <p>企业参观 · 交流座谈 · 产品体验</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="result-actions result-actions--compact reveal">
+          <button class="back-top" type="button" data-jump="home">回到开场 ↑</button>
+        </div>
+
+        <footer class="site-footer">
+          <p>川粤火线启新程 · 青春实践探科创</p>
+          <small>CHUAN · YUE · HOT</small>
+        </footer>
+      </section>
+    </main>
+
+    <nav class="screen-nav" aria-label="页面导航">
+      <button class="is-active" type="button" data-jump="home" aria-label="首页"><span></span></button>
+      <button type="button" data-jump="journey" aria-label="实践"><span></span></button>
+      <button type="button" data-jump="missions" aria-label="行动"><span></span></button>
+      <button type="button" data-jump="results" aria-label="成果"><span></span></button>
+    </nav>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
